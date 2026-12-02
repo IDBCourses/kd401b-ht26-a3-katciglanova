@@ -1,0 +1,32 @@
+:root {
+  --background-color: hsl(253, 0%, 88%);
+  --text-color: hsl(0, 86%, 39%);
+  --heading-color: hsl(0, 86%, 30%);
+  --accent-color: hsl(222, 43%, 37%);
+  --accent-hover: hsl(222, 43%, 9%);
+}
+
+html {
+  background-color: var(--background-color);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--heading-color);
+}
+
+ul,
+a {
+  color: var(--accent-color);
+}
+
+ul:hover,
+a:hover {
+  color: var(--accent-hover);
+}
+
+p {
+  color: var(--text-color);
+}
