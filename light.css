@@ -4,5 +4,6 @@
   --heading-color: hsl(0, 86%, 30%);
   --accent-color: hsl(222, 43%, 37%);
   --accent-hover: hsl(222, 43%, 9%);
-  --button-color: hsl(0, 0%, 80%);
+  --button-color: hsl(0, 0%, 14%);
+  --button-text-color: hsl(0, 86%, 80%);
 }
