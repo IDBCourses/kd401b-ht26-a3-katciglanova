@@ -1,0 +1,46 @@
+@font-face {
+  font-family: "CMU Serif";
+  src: url("fonts/cmunti.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "CMU Serif";
+  src: url("fonts/cmunbi.ttf") format("truetype");
+  font-weight: bold;
+  font-style: italic;
+}
+
+:root {
+  --heading-font: "CMU Serif", serif;
+  --h1-weight: bold;
+  --h-style: italic;
+
+  --h1-size: 3rem;
+  --h1-line: 3.5rem;
+  --h1-spacing: -0.01em;
+
+  --small-headings-weight: normal;
+
+  --h2-size: 2.25rem;
+  --h2-line: 2.75rem;
+  --h2-spacing: -0.005em;
+
+  --h3-size: 1.625rem;
+  --h3-line: 2.125rem;
+  --h4-size: 1.25rem;
+  --h4-line: 1.75rem;
+
+  --body-font: "Libertinus Serif", serif;
+  --body-weight: 400;
+  --body-size: 1.125rem;
+  --body-line: 1.875rem;
+
+  --caption-size: 0.9375rem;
+  --caption-line: 1.375rem;
+
+  --text-spacing: 0;
+
+  --max-width: 70ch;
+}

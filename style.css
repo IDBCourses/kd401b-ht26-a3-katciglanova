@@ -1,20 +1,16 @@
-@font-face {
-  font-family: "CMU Serif";
-  src: url("fonts/cmunti.ttf") format("truetype");
-  font-weight: normal;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: "CMU Serif";
-  src: url("fonts/cmunbi.ttf") format("truetype");
-  font-weight: bold;
-  font-style: italic;
-}
-
 html {
   background-color: var(--background-color);
-  font-family: "Libertinus Serif", serif;
+}
+
+body {
+  color: var(--text-color);
+  font-family: var(--body-font);
+  font-weight: var(--body-weight);
+  font-size: var(--body-size);
+  line-height: var(--body-line);
+  letter-spacing: var(--text-spacing);
+  max-width: var(--max-width);
+  margin-inline: auto;
 }
 
 h1,
@@ -22,11 +18,38 @@ h2,
 h3,
 h4 {
   color: var(--heading-color);
-  font-family: "CMU Serif", serif;
+  font-family: var(--heading-font);
 }
 
-body {
-  color: var(--text-color);
+h1 {
+  font-weight: var(--h1-weight);
+  font-style: var(--h-style);
+  font-size: var(--h1-size);
+  line-height: var(--h1-line);
+  letter-spacing: var(--h1-spacing);
+}
+
+h2,
+h3,
+h4 {
+  font-weight: var(--small-headings-weight);
+  font-style: var(--h-style);
+}
+
+h2 {
+  font-size: var(--h2-size);
+  line-height: var(--h2-line);
+  letter-spacing: var(--h2-spacing);
+}
+
+h3 {
+  font-size: var(--h3-size);
+  line-height: var(--h3-line);
+}
+
+h4 {
+  font-size: var(--h4-size);
+  line-height: var(--h4-line);
 }
 
 .link {
@@ -41,4 +64,10 @@ button {
   background-color: var(--button-color);
   color: var(--button-text-color);
   border: none;
+  font: inherit;
+}
+
+figcaption {
+  font-size: var(--caption-size);
+  line-height: var(--caption-line);
 }
