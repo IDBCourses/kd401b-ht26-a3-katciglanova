@@ -1,5 +1,20 @@
+@font-face {
+  font-family: "CMU Serif";
+  src: url("fonts/cmunti.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "CMU Serif";
+  src: url("fonts/cmunbi.ttf") format("truetype");
+  font-weight: bold;
+  font-style: italic;
+}
+
 html {
   background-color: var(--background-color);
+  font-family: "Libertinus Serif", serif;
 }
 
 h1,
@@ -7,20 +22,19 @@ h2,
 h3,
 h4 {
   color: var(--heading-color);
+  font-family: "CMU Serif", serif;
 }
 
-ul,
-a {
+body {
+  color: var(--text-color);
+}
+
+.link {
   color: var(--accent-color);
 }
 
-ul:hover,
-a:hover {
+.link:hover {
   color: var(--accent-hover);
-}
-
-p {
-  color: var(--text-color);
 }
 
 button {

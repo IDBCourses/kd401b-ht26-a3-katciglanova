@@ -5,7 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio: [Insert Name Here]</title>
     <script src="script.js" type="module"></script>
-    <!-- Optional: Link to a CSS file if desired -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
     <link id="palette" rel="stylesheet" href="light.css" />
   </head>
@@ -16,9 +21,9 @@
       <h1>Blog Site Title</h1>
       <nav>
         <ul>
-          <li><a href=".">Home</a></li>
-          <li><a href=".">About</a></li>
-          <li><a href=".">Contact</a></li>
+          <li><a href="." class="link">Home</a></li>
+          <li><a href="." class="link">About</a></li>
+          <li><a href="." class="link">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -45,6 +50,26 @@
             hierarchy.
           </p>
           <p>More content goes here.</p>
+          <figure>
+            <img
+              src="https://placehold.co/160x90"
+              alt="Placeholder"
+              width="160"
+              height="90"
+            />
+            <figcaption>this is a picture</figcaption>
+          </figure>
+          <blockquote>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat
+              cumque, nobis quaerat nemo expedita ipsa.
+            </p>
+          </blockquote>
+          <ul>
+            <li>Lorem ipsum dolor sit.</li>
+            <li>Iusto aut tenetur optio.</li>
+            <li>Quis accusamus accusantium quos.</li>
+          </ul>
         </section>
         <!-- Optional: Comments section -->
         <section aria-label="Comments">
@@ -57,15 +82,15 @@
       <aside>
         <h3>Related Links</h3>
         <ul>
-          <li><a href="#">Link 1</a></li>
-          <li><a href="#">Link 2</a></li>
+          <li><a href="#" class="link">Link 1</a></li>
+          <li><a href="#" class="link">Link 2</a></li>
         </ul>
       </aside>
     </main>
 
     <footer>
       <p>&copy; 2025 Blog Site. All rights reserved.</p>
-      <p><a href="mailto:contact@example.com">Contact Us</a></p>
+      <p><a href="mailto:contact@example.com" class="link">Contact Us</a></p>
     </footer>
   </body>
 </html>
