@@ -1,14 +1,29 @@
-const link = document.querySelector("#palette");
-const button = document.querySelector("#theme");
+const linkColor = document.querySelector("#lightStyle");
+const buttonColor = document.querySelector("#colorTheme");
 
-button.addEventListener("click", () => {
-  const isDark = link.getAttribute("href") === "dark.css";
+const linkMode = document.querySelector("#defaultStyle");
+const buttonMode = document.querySelector("#readingTheme");
+
+buttonColor.addEventListener("click", () => {
+  const isDark = linkColor.getAttribute("href") === "dark.css";
 
   if (isDark) {
-    link.setAttribute("href", "light.css");
-    button.textContent = "Dark Mode";
+    linkColor.setAttribute("href", "light.css");
+    buttonColor.textContent = "Dark Mode";
   } else {
-    link.setAttribute("href", "dark.css");
-    button.textContent = "Light Mode";
+    linkColor.setAttribute("href", "dark.css");
+    buttonColor.textContent = "Light Mode";
+  }
+});
+
+buttonMode.addEventListener("click", () => {
+  const isOn = linkMode.getAttribute("href") === "reading.css";
+
+  if (isOn) {
+    linkMode.setAttribute("href", "type.css");
+    buttonMode.textContent = "Reading Mode";
+  } else {
+    linkMode.setAttribute("href", "reading.css");
+    buttonMode.textContent = "Default Mode";
   }
 });
