@@ -10,7 +10,6 @@ body {
   line-height: var(--body-line);
   letter-spacing: var(--text-spacing);
   max-width: var(--max-width);
-  margin-inline: auto;
   font-optical-sizing: auto;
 }
 
